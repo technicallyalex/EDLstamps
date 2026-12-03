@@ -6,21 +6,10 @@
 
 [Download for Windows x64](https://github.com/technicallyalex/EDLstamps/releases/latest) · [Try the sample EDL](examples/sample-markers.edl) · [View the wordmark](assets/edlstamps-wordmark.png)
 
-## Screenshots
-
-![EDLstamps in Light mode with a sample EDL and five generated chapters](docs/screenshots/edlstamps-light.png)
-
-<details>
-<summary>See Dark mode</summary>
-
-![EDLstamps in Dark mode with the same sample and generated chapters](docs/screenshots/edlstamps-dark.png)
-
-</details>
-
 ## Quick Start
 
 1. Download and extract the Windows x64 ZIP from [Releases](https://github.com/technicallyalex/EDLstamps/releases/latest). Run `EDLstamps.exe` from the extracted folder. No installer or Python installation is required.
-2. Export your timeline markers from DaVinci Resolve as an EDL. In EDLstamps, select **Browse** to open the file, or paste its contents into **EDL Input**. You can also use the sample EDL above.
+2. Export your timeline markers from DaVinci Resolve as an EDL. In EDLstamps, select **Browse** to open the file, or paste its contents into **EDL Input**. To test the workflow, [download the sample EDL](examples/sample-markers.edl) and open it the same way.
 3. Set **FPS** to match the timeline. The **YouTube Chapters** pane updates as you change the input and options.
 4. Select **Copy to Clipboard** to paste the chapters into a YouTube description, or **Save as Text File** to keep a `.txt` copy.
 
@@ -33,6 +22,17 @@ The sample produces:
 3:42 Practical tips
 5:15 Recap
 ```
+
+## Screenshots
+
+![EDLstamps in Light mode with a sample EDL and five generated chapters](docs/screenshots/edlstamps-light.png)
+
+<details>
+<summary>See Dark mode</summary>
+
+![EDLstamps in Dark mode with the same sample and generated chapters](docs/screenshots/edlstamps-dark.png)
+
+</details>
 
 ## Features
 
